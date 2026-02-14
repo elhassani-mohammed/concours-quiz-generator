@@ -593,7 +593,7 @@ st.markdown("---")
 st.markdown("""
 <div style='text-align: center; color: #666;'>
     <p><strong>Professional Concours Quiz Generator</strong></p>
-    <p>Mohammed EL Hassani - Anass EL mottaleb</p>
+    <p>Mohammed EL Hassani</p>
     <p style='font-size: 0.9rem;'>Get your free API key at <a href='https://console.groq.com' target='_blank'>console.groq.com</a></p>
 </div>
 """, unsafe_allow_html=True)
