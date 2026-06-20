@@ -2,6 +2,10 @@
 
 `Concours Quiz Generator` is a Streamlit app that reads a syllabus PDF, extracts academic domains and topics with Groq, generates a professional quiz, and scores the user interactively.
 
+## 📱 App Link
+
+**Try it here:** [https://concours-quiz-generator.streamlit.app](https://concours-quiz-generator.streamlit.app)
+
 ## Features
 
 - Upload a PDF syllabus, curriculum, or study guide
